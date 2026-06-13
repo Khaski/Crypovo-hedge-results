@@ -115,7 +115,7 @@
     <div>
       <div class="logo">Crypovo</div>
       <h1>КРИВА<br><span>КАПІТАЛУ</span></h1>
-      <p class="subtitle">Хедж-стратегії · Polymarket + F'ючерс<br>Стартовий капітал $10,000 · Алокація 20% на кожну угоду<br>Квітень 2025 — Червень 2026</p>
+      <p class="subtitle">Хедж-стратегії · Polymarket + F'ючерс<br>Стартовий капітал $10,000 · Алокація 15% на кожну угоду<br>Квітень 2025 — Червень 2026</p>
     </div>
     <div class="header-right">
       <div class="tag"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;"></span> <span id="tradeCountTag">48 УГОД ЗАВЕРШЕНО</span></div>
@@ -131,7 +131,7 @@
     <div class="kpi">
       <div class="kpi-label">Початковий капітал</div>
       <div class="kpi-value">$10,000</div>
-      <div class="kpi-sub">СТАРТОВА СУМА</div>
+      <div class="kpi-sub">ТЕОРЕТИЧНИЙ КАПІТАЛ</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Фінальний капітал</div>
@@ -178,8 +178,8 @@
   </div>
 
   <div class="formula-box">
-    Логіка розрахунку: &nbsp;<span>результат на позицію × 20% алокації = вплив на капітал</span><br>
-    Приклад: угода +<span>109%</span> на позицію → +<span>21.8%</span> до капіталу → $10,000 → $<span>12,180</span>
+    Логіка розрахунку: &nbsp;<span>результат на позицію × 15% алокації = вплив на капітал</span><br>
+    Приклад: угода +<span>109%</span> на позицію → +<span>16.35%</span> до капіталу → $10,000 → $<span>11,635</span>
   </div>
 
   <div class="chart-wrap" id="chartBox">
@@ -216,21 +216,21 @@
 
   <div class="footer">
     <div class="footer-note">
+      * Взятий теоретичний капітал $10,000 для розрахунків<br>
       * Числа з таблиці × 100 = % прибутку на позицію<br>
-      * Вплив на капітал = % позиції × 20% алокації · Складний відсоток<br>
-      * Капітал $10,000 · Угоди "В роботі" не враховані
+      * Вплив на капітал = % позиції × 15% алокації · Складний відсоток
     </div>
     <div class="tag">CRYPOVO · HEDGE STRATEGY</div>
   </div>
 </div>
 
 <script>
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwffJgeEyVyOrP2-o5vDqSro4NSzDVfj699c6WxVxGV1s_WJs0MdJ78zJFYx-xFC9Jw/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyojYt63bnngpKEmAnqPPt0VHg2R_COOEwoWHj745q1Bb-amsBW78pccYAkR6RpMFLZ/exec';
 const START_CAPITAL = 10000;
-const ALLOCATION = 0.20;
+const ALLOCATION = 0.15;
 
 // Fallback static data (from Excel as of June 2026)
-const STATIC_TRADES = [{"date":"2025-04-09","capital":10000},{"date":"2025-05-13","capital":12180.0,"rp":109.0,"rc":21.8,"type":"Гібридна угода","coin":"ETH"},{"date":"2025-07-11","capital":12391.93,"rp":8.7,"rc":1.74,"type":"Яка ціна буде раніше","coin":"ETH"},{"date":"2025-07-11","capital":13209.8,"rp":33.0,"rc":6.6,"type":"Тест ціни","coin":"BTC"},{"date":"2025-07-16","capital":14372.26,"rp":44.0,"rc":8.8,"type":"Гібридна угода","coin":"ETH"},{"date":"2025-08-08","capital":14515.98,"rp":5.0,"rc":1.0,"type":"Яка ціна буде раніше","coin":"ETH"},{"date":"2025-08-11","capital":14754.05,"rp":8.2,"rc":1.64,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2025-08-11","capital":15111.09,"rp":12.1,"rc":2.42,"type":"Тест ціни","coin":"BTC"},{"date":"2025-08-22","capital":16229.32,"rp":37.0,"rc":7.4,"type":"Гібридна угода","coin":"XPL"},{"date":"2025-08-22","capital":16294.23,"rp":2.0,"rc":0.4,"type":"Тест ціни","coin":"ETH"},{"date":"2025-09-18","capital":16913.41,"rp":19.0,"rc":3.8,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-04","capital":17826.74,"rp":27.0,"rc":5.4,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2025-11-04","capital":17719.78,"rp":-3.0,"rc":-0.6,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-04","capital":17719.78,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-14","capital":17719.78,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-19","capital":17790.66,"rp":2.0,"rc":0.4,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-20","capital":20459.26,"rp":75.0,"rc":15.0,"type":"Тест ціни","coin":"ETH"},{"date":"2025-11-22","capital":20704.77,"rp":6.0,"rc":1.2,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-02","capital":20704.77,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-05","capital":20828.99,"rp":3.0,"rc":0.6,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-06","capital":20995.63,"rp":4.0,"rc":0.8,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-10","capital":20701.69,"rp":-7.0,"rc":-1.4,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-11","capital":20908.7,"rp":5.0,"rc":1.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-19","capital":21368.7,"rp":11.0,"rc":2.2,"type":"Тест ціни","coin":"BTC"},{"date":"2026-01-01","capital":21368.7,"rp":0.0,"rc":0.0,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2026-02-05","capital":21710.6,"rp":8.0,"rc":1.6,"type":"Тест ціни","coin":"ETH"},{"date":"2026-02-11","capital":22318.49,"rp":14.0,"rc":2.8,"type":"Гібридна угода","coin":"ETH"},{"date":"2026-03-01","capital":22407.77,"rp":2.0,"rc":0.4,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-04","capital":25813.75,"rp":76.0,"rc":15.2,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-03-04","capital":26897.92,"rp":21.0,"rc":4.2,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-16","capital":27274.49,"rp":7.0,"rc":1.4,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-17","capital":27274.49,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-14","capital":27383.59,"rp":2.0,"rc":0.4,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-04-14","capital":28259.87,"rp":16.0,"rc":3.2,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-20","capital":30520.66,"rp":40.0,"rc":8.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-22","capital":30520.66,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-05","capital":31802.52,"rp":21.0,"rc":4.2,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-05-06","capital":32756.6,"rp":15.0,"rc":3.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-15","capital":33215.19,"rp":7.0,"rc":1.4,"type":"Тест ціни","coin":"SOL"},{"date":"2026-05-16","capital":32085.88,"rp":-17.0,"rc":-3.4,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-16","capital":31315.82,"rp":-12.0,"rc":-2.4,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-17","capital":30877.39,"rp":-7.0,"rc":-1.4,"type":"Тест ціни","coin":"ETH"},{"date":"2026-05-17","capital":29704.05,"rp":-19.0,"rc":-3.8,"type":"Тест ціни","coin":"ETH"},{"date":"2026-05-18","capital":29763.46,"rp":1.0,"rc":0.2,"type":"Гібридна угода","coin":"Інше"},{"date":"2026-05-26","capital":30358.73,"rp":10.0,"rc":2.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-03","capital":31451.64,"rp":18.0,"rc":3.6,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-03","capital":31451.64,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-06","capital":31577.45,"rp":2.0,"rc":0.4,"type":"Тест ціни","coin":"ETH"},{"date":"2026-06-06","capital":33093.17,"rp":24.0,"rc":4.8,"type":"Гібридна угода","coin":"ETH"}];
+const STATIC_TRADES = [{"date":"2025-04-09","capital":10000},{"date":"2025-05-13","capital":11635.0,"rp":109.0,"rc":16.35,"type":"Гібридна угода","coin":"ETH"},{"date":"2025-07-11","capital":11786.84,"rp":8.7,"rc":1.3,"type":"Яка ціна буде раніше","coin":"ETH"},{"date":"2025-07-11","capital":12370.29,"rp":33.0,"rc":4.95,"type":"Тест ціни","coin":"BTC"},{"date":"2025-07-16","capital":13186.72,"rp":44.0,"rc":6.6,"type":"Гібридна угода","coin":"ETH"},{"date":"2025-08-08","capital":13285.62,"rp":5.0,"rc":0.75,"type":"Яка ціна буде раніше","coin":"ETH"},{"date":"2025-08-11","capital":13449.04,"rp":8.2,"rc":1.23,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2025-08-11","capital":13693.14,"rp":12.1,"rc":1.81,"type":"Тест ціни","coin":"BTC"},{"date":"2025-08-22","capital":14453.11,"rp":37.0,"rc":5.55,"type":"Гібридна угода","coin":"XPL"},{"date":"2025-08-22","capital":14496.47,"rp":2.0,"rc":0.3,"type":"Тест ціни","coin":"ETH"},{"date":"2025-09-18","capital":14909.62,"rp":19.0,"rc":2.85,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-04","capital":15513.45,"rp":27.0,"rc":4.05,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2025-11-04","capital":15443.64,"rp":-3.0,"rc":-0.45,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-04","capital":15443.64,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-14","capital":15443.64,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-19","capital":15489.98,"rp":2.0,"rc":0.3,"type":"Тест ціни","coin":"BTC"},{"date":"2025-11-20","capital":17232.6,"rp":75.0,"rc":11.25,"type":"Тест ціни","coin":"ETH"},{"date":"2025-11-22","capital":17387.69,"rp":6.0,"rc":0.9,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-02","capital":17387.69,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-05","capital":17465.94,"rp":3.0,"rc":0.45,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-06","capital":17570.73,"rp":4.0,"rc":0.6,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-10","capital":17386.24,"rp":-7.0,"rc":-1.05,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-11","capital":17516.64,"rp":5.0,"rc":0.75,"type":"Тест ціни","coin":"BTC"},{"date":"2025-12-19","capital":17805.66,"rp":11.0,"rc":1.65,"type":"Тест ціни","coin":"BTC"},{"date":"2026-01-01","capital":17805.66,"rp":0.0,"rc":0.0,"type":"Яка ціна буде раніше","coin":"BTC"},{"date":"2026-02-05","capital":18019.33,"rp":8.0,"rc":1.2,"type":"Тест ціни","coin":"ETH"},{"date":"2026-02-11","capital":18397.73,"rp":14.0,"rc":2.1,"type":"Гібридна угода","coin":"ETH"},{"date":"2026-03-01","capital":18452.93,"rp":2.0,"rc":0.3,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-04","capital":20556.56,"rp":76.0,"rc":11.4,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-03-04","capital":21204.09,"rp":21.0,"rc":3.15,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-16","capital":21426.73,"rp":7.0,"rc":1.05,"type":"Тест ціни","coin":"BTC"},{"date":"2026-03-17","capital":21426.73,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-14","capital":21491.02,"rp":2.0,"rc":0.3,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-04-14","capital":22006.8,"rp":16.0,"rc":2.4,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-20","capital":23327.21,"rp":40.0,"rc":6.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-04-22","capital":23327.21,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-05","capital":24062.01,"rp":21.0,"rc":3.15,"type":"Гібридна угода","coin":"BTC"},{"date":"2026-05-06","capital":24603.41,"rp":15.0,"rc":2.25,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-15","capital":24861.75,"rp":7.0,"rc":1.05,"type":"Тест ціни","coin":"SOL"},{"date":"2026-05-16","capital":24227.77,"rp":-17.0,"rc":-2.55,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-16","capital":23791.67,"rp":-12.0,"rc":-1.8,"type":"Тест ціни","coin":"BTC"},{"date":"2026-05-17","capital":23541.86,"rp":-7.0,"rc":-1.05,"type":"Тест ціни","coin":"ETH"},{"date":"2026-05-17","capital":22870.92,"rp":-19.0,"rc":-2.85,"type":"Тест ціни","coin":"ETH"},{"date":"2026-05-18","capital":22905.22,"rp":1.0,"rc":0.15,"type":"Гібридна угода","coin":"Інше"},{"date":"2026-05-26","capital":23248.8,"rp":10.0,"rc":1.5,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-03","capital":23876.52,"rp":18.0,"rc":2.7,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-03","capital":23876.52,"rp":0.0,"rc":0.0,"type":"Тест ціни","coin":"BTC"},{"date":"2026-06-06","capital":23948.15,"rp":2.0,"rc":0.3,"type":"Тест ціни","coin":"ETH"},{"date":"2026-06-06","capital":24810.28,"rp":24.0,"rc":3.6,"type":"Гібридна угода","coin":"ETH"}];
 
 let trades = STATIC_TRADES;
 
@@ -303,121 +303,140 @@ function parseCSV(text) {
   return { curve, activeCount: activeList.length, totalCompleted: completed.length };
 }
 
-async function loadFromSheets() {
+function loadFromSheets() {
   document.getElementById('lastUpdated').textContent = 'завантаження...';
-  try {
-    const resp = await fetch(APPS_SCRIPT_URL);
-    if (!resp.ok) throw new Error('HTTP ' + resp.status);
-    const raw = await resp.json(); // array of arrays [[header,...],[row,...],...]
 
-    const headers = raw[0].map(h => String(h).trim());
-    const colIdx = (names) => {
-      for (const n of names) {
-        const i = headers.findIndex(h => h.toLowerCase().includes(n.toLowerCase()));
-        if (i >= 0) return i;
-      }
-      return -1;
-    };
+  const cbName = 'cb_' + Date.now();
+  const script = document.createElement('script');
+  script.src = APPS_SCRIPT_URL + '?callback=' + cbName;
 
-    const iStatus = colIdx(['Статус']);
-    const iOpen   = colIdx(['Дата старту', 'відкриття']);
-    const iClose  = colIdx(['Дата закриття']);
-    const iResult = colIdx(['Результат']);
-    const iType   = colIdx(['Тип хеджу', 'Тип']);
-    const iCoin   = colIdx(['Монета']);
+  const timer = setTimeout(() => {
+    cleanup();
+    useFallback('таймаут');
+  }, 10000);
 
-    if (iResult < 0 || iClose < 0) throw new Error('columns not found');
+  function cleanup() {
+    clearTimeout(timer);
+    if (script.parentNode) script.parentNode.removeChild(script);
+    delete window[cbName];
+  }
 
-    const completed = [];
-    let activeCount = 0;
+  function useFallback(reason) {
+    trades = STATIC_TRADES;
+    renderAll(trades);
+    document.getElementById('lastUpdated').textContent = 'офлайн · ' + reason;
+  }
 
-    for (let i = 1; i < raw.length; i++) {
-      const row = raw[i];
-      if (!row || row.length < 3) continue;
-      const status = String(row[2] || '').trim(); // статус завжди 3-тя колонка (індекс 2)
-      const closeVal = row[iClose];
-      const resultRaw = parseFloat(String(row[iResult] || '').replace(',', '.'));
+  window[cbName] = function(raw) {
+    cleanup();
+    try {
+      const headers = raw[0].map(h => String(h).trim());
+      const colIdx = (names) => {
+        for (const n of names) {
+          const i = headers.findIndex(h => h.toLowerCase().includes(n.toLowerCase()));
+          if (i >= 0) return i;
+        }
+        return -1;
+      };
+      const iOpen   = colIdx(['Дата старту']);
+      const iClose  = colIdx(['Дата закриття']);
+      const iResult = colIdx(['Результат']);
+      const iType   = colIdx(['Тип хеджу', 'Тип']);
+      const iCoin   = colIdx(['Монета']);
 
-      if (status === 'В роботі') { activeCount++; continue; }
-      if (status !== 'Завершено') continue;
-      if (isNaN(resultRaw)) continue;
-
-      // Parse date — may come as Date object string or formatted date
       const parseDate = (v) => {
         if (!v) return null;
-        if (v instanceof Date) return v.toISOString().slice(0,10);
         const s = String(v).trim();
-        if (!s) return null;
+        if (!s || s === 'null') return null;
+        // Apps Script повертає дати як рядки типу "Wed Apr 09 2025 00:00:00 GMT+0000"
         const d = new Date(s);
-        if (!isNaN(d)) return d.toISOString().slice(0,10);
-        // Try DD.MM.YYYY
-        const m = s.match(/(\d{1,2})[\.\-\/](\d{1,2})[\.\-\/](\d{4})/);
+        if (!isNaN(d.getTime())) return d.toISOString().slice(0, 10);
+        // DD.MM.YYYY
+        const m = s.match(/(\d{1,2})[.\-\/](\d{1,2})[.\-\/](\d{4})/);
         if (m) return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;
         return null;
       };
 
-      const closeDate = parseDate(closeVal);
-      const openDate  = parseDate(row[iOpen]) || closeDate;
-      if (!closeDate) continue;
-      completed.push({ close: closeDate, open: openDate, result: resultRaw, type: String(row[iType]||''), coin: String(row[iCoin]||'') });
+      const completed = [];
+      let activeCount = 0;
+      let completedCount = 0;
+
+      for (let i = 1; i < raw.length; i++) {
+        const row = raw[i];
+        if (!row || row.length < 3) continue;
+        const status = String(row[2] || '').trim();
+        if (status === 'В роботі') { activeCount++; continue; }
+        if (status !== 'Завершено') continue;
+        completedCount++; // рахуємо всі завершені
+        const resultRaw = parseFloat(String(row[iResult] || '').replace(',', '.'));
+        if (isNaN(resultRaw)) continue;
+        const closeDate = parseDate(row[iClose]);
+        const openDate  = parseDate(row[iOpen]) || closeDate;
+        if (!closeDate) continue; // без дати — в криву не беремо
+        completed.push({ close: closeDate, open: openDate, result: resultRaw, type: String(row[iType]||''), coin: String(row[iCoin]||'') });
+      }
+
+      if (completed.length < 2) throw new Error('parsed ' + completed.length + ' trades');
+      completed.sort((a,b) => new Date(a.close) - new Date(b.close));
+
+      let capital = START_CAPITAL;
+      const curve = [{ date: completed[0].open, capital }];
+      for (const t of completed) {
+        const posPct = t.result * 100;
+        capital = capital * (1 + posPct * ALLOCATION / 100);
+        curve.push({
+          date: t.close,
+          capital: Math.round(capital * 100) / 100,
+          rp: Math.round(posPct * 100) / 100,
+          rc: Math.round(posPct * ALLOCATION * 100) / 100,
+          type: t.type, coin: t.coin
+        });
+      }
+
+      // Рахуємо wins серед всіх завершених з результатом
+      const winsTotal = completed.filter(t => t.result * 100 > 0).length;
+
+      trades = curve;
+      renderAll(trades, completedCount, winsTotal);
+      document.getElementById('activeTrades').textContent = activeCount + ' УГОД В РОБОТІ';
+      document.getElementById('tradeCountTag').textContent = completedCount + ' УГОД ЗАВЕРШЕНО';
+      document.getElementById('lastUpdated').textContent =
+        'оновлено: ' + new Date().toLocaleTimeString('uk-UA', {hour:'2-digit', minute:'2-digit'});
+
+    } catch(e) {
+      console.warn('Parse error:', e);
+      useFallback(e.message);
     }
+  };
 
-    if (completed.length < 2) throw new Error('not enough completed trades');
-
-    completed.sort((a,b) => new Date(a.close) - new Date(b.close));
-
-    // Build equity curve
-    let capital = START_CAPITAL;
-    const curve = [{ date: completed[0].open, capital }];
-    for (const t of completed) {
-      const posPct = t.result * 100;
-      capital = capital * (1 + posPct * ALLOCATION / 100);
-      curve.push({
-        date: t.close,
-        capital: Math.round(capital * 100) / 100,
-        rp: Math.round(posPct * 100) / 100,
-        rc: Math.round(posPct * ALLOCATION * 100) / 100,
-        type: t.type,
-        coin: t.coin
-      });
-    }
-
-    trades = curve;
-    renderAll(trades);
-    document.getElementById('activeTrades').textContent = activeCount + ' УГОД В РОБОТІ';
-    document.getElementById('tradeCountTag').textContent = completed.length + ' УГОД ЗАВЕРШЕНО';
-    document.getElementById('lastUpdated').textContent =
-      'оновлено: ' + new Date().toLocaleTimeString('uk-UA', {hour:'2-digit', minute:'2-digit'});
-
-  } catch(e) {
-    console.warn('Sheets load failed, using static data:', e);
-    trades = STATIC_TRADES;
-    renderAll(trades);
-    document.getElementById('lastUpdated').textContent = 'офлайн · статичні дані';
-  }
+  script.onerror = () => { cleanup(); useFallback('помилка скрипту'); };
+  document.head.appendChild(script);
 }
 
-function renderAll(tr) {
-  renderKPIs(tr);
+function renderAll(tr, totalCompleted, totalWins) {
+  renderKPIs(tr, totalCompleted, totalWins);
   renderChart(tr);
   renderStratBars(tr);
   renderCoinBars(tr);
   renderTable(tr);
 }
 
-function renderKPIs(tr) {
-  const completed = tr.filter(t => t.rp !== undefined);
+function renderKPIs(tr, totalCompleted, totalWins) {
   const last = tr[tr.length - 1];
   const profit = last.capital - START_CAPITAL;
   const ret = (profit / START_CAPITAL * 100).toFixed(2);
-  const wins = completed.filter(t => t.rp > 0).length;
-  const winPct = Math.round(wins / completed.length * 100);
+
+  // Якщо передані реальні дані — використовуємо їх, інакше рахуємо з кривої
+  const completedForStats = tr.filter(t => t.rp !== undefined);
+  const wins = totalWins !== undefined ? totalWins : completedForStats.filter(t => t.rp > 0).length;
+  const total = totalCompleted !== undefined ? totalCompleted : completedForStats.length;
+  const winPct = Math.round(wins / total * 100);
 
   document.getElementById('kpiFinal').textContent = '$' + Math.round(last.capital).toLocaleString();
   document.getElementById('kpiProfit').textContent = '+$' + Math.round(profit).toLocaleString() + ' чистий прибуток';
   document.getElementById('kpiReturn').textContent = '+' + ret + '%';
   document.getElementById('kpiWinRate').textContent = winPct + '%';
-  document.getElementById('kpiWinSub').textContent = wins + ' з ' + completed.length + ' угод у плюс';
+  document.getElementById('kpiWinSub').textContent = wins + ' з ' + total + ' угод у плюс';
 }
 
 function renderChart(tr) {
